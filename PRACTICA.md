@@ -74,7 +74,7 @@ Despliegue de un servidor LAMP (Apache, MySQL, PHP) con Docker Compose usando `s
 ## Instrucciones de despliegue y evidencias
 
 1. Clonar el repositorio, copiar `sample.env` a `.env` y configurar las variables y puertos locales (`127.0.0.1`).
-2. Ejecutar `docker compose up -d` y comprobar los contenedores con `docker compose ps`[cite: 6].
+2. Ejecutar `docker compose up -d` y comprobar los contenedores con `docker compose ps`.
 3. Acceder a `http://localhost:8081/smr.php`, `http://localhost:8081/servicios.php` y `http://localhost:8082`.
 
 ![Página del servidor](capturas/servidor.png)
